@@ -3,7 +3,7 @@
 
 package:
   name: r-mgrs
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url: https://github.com/hrbrmstr/mgrs/archive/v{{ version }}.tar.gz
@@ -12,7 +12,7 @@ source:
     - 0001-Replace-PI-by-M_PI-for-STRICT_R_HEADERS.patch
 
 build:
-  number: 5
+  number: 6
   rpaths:
     - lib/R/lib/
     - lib/
